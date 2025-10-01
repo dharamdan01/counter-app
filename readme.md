@@ -22,7 +22,7 @@ This app lets users increment or decrement a number using buttons and also set a
 ---
 
 ## 📸 Demo & Preview  
-👉 [Live Demo]
+👉 [Live Demo] (https://counter-web-app-javascript.netlify.app/)
 
 ## 📸 Preview
 ![Bill Divider Demo](/assests/project-demo.png)
